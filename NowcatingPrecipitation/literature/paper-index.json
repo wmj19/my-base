@@ -4621,6 +4621,71 @@
       "indexed_evidence": "Crossref refreshed the Copernicus article record on 2026-11-21.",
       "priority_dataset_match": "None",
       "radar_dataset_evidence": "The open article states that experiments use a southern China radar dataset and evaluate future radar echoes and heavy-rainfall thresholds."
+    },
+    {
+      "title": "AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting",
+      "url": "https://arxiv.org/abs/2611.34101",
+      "doi": "10.48550/arXiv.2611.34101",
+      "arxiv_id": "2611.34101",
+      "source": "arXiv",
+      "date_added": "2026-11-30",
+      "submission_date": "2026-11-25",
+      "priority_dataset_match": "SEVIR",
+      "radar_dataset_evidence": "Experiments use radar-derived SEVIR VIL sequences and 6-minute Guangdong composite radar-reflectivity mosaics, including a 10-input-to-30-output-frame 3-hour task."
+    },
+    {
+      "title": "Scaling generative radar nowcasting to three dimensions across China",
+      "url": "https://www.researchsquare.com/article/rs-11718910/v1",
+      "doi": "10.21203/rs.3.rs-11718910/v1",
+      "source": "Research Square",
+      "date_added": "2026-11-30",
+      "publication_date": "2026-11-23",
+      "priority_dataset_match": "None",
+      "radar_dataset_evidence": "The model is trained and independently tested on 6-minute, 0.02-degree CMA national composite radar-reflectivity mosaics and is also evaluated zero-shot on 24-level CAPPI radar volumes."
+    },
+    {
+      "title": "TSF-Nowcaster: Latent Temporal Recalibration and Dual-Frequency Refinement for High-Threshold Radar Nowcasting",
+      "url": "https://ieeexplore.ieee.org/document/11795589/",
+      "doi": "10.1109/CCPCDL71372.2026.11795589",
+      "source": "CCPCDL 2026 / IEEE Xplore",
+      "date_added": "2026-11-30",
+      "publication_date": "2026-09",
+      "indexed_evidence": "Crossref created the IEEE conference-paper record on 2026-11-24 and indexed it on 2026-11-25.",
+      "priority_dataset_match": "ShangHai / Shanghai (MeteoNet is not MetNet)",
+      "radar_dataset_evidence": "The official abstract frames the task as radar-echo sequence prediction and reports experiments on Shanghai Radar and MeteoNet weather-radar mosaics."
+    },
+    {
+      "title": "A Precipitation Nowcasting Method Using Radar Echo Data Based on Attentive ConvLSTM and Three-Channel UNet",
+      "url": "https://link.springer.com/article/10.1007/s11760-025-04562-1",
+      "doi": "10.1007/s11760-025-04562-1",
+      "source": "Signal, Image and Video Processing / Springer",
+      "date_added": "2026-11-30",
+      "publication_date": "2025-09-05",
+      "indexed_evidence": "Crossref refreshed the Springer article record on 2026-11-25.",
+      "priority_dataset_match": "None",
+      "radar_dataset_evidence": "The two-stage system predicts future radar echoes from historical dual-polarization radar features and then maps three radar channels to precipitation with a UNet; the publisher page links separate radar and rainfall datasets."
+    },
+    {
+      "title": "Tropical Cyclone Precipitation Nowcasting Based on Flow Matching Model With Numerical Wind Field Constraints",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122329",
+      "doi": "10.1029/2026GL122329",
+      "source": "Geophysical Research Letters / AGU / Wiley",
+      "date_added": "2026-11-30",
+      "publication_date": "2026-09-17",
+      "indexed_evidence": "Crossref refreshed the Wiley article record on 2026-11-26; the full article now provides radar-dataset evidence that was unavailable during earlier scans.",
+      "priority_dataset_match": "None",
+      "radar_dataset_evidence": "Experiments use radar-driven MRMS precipitation rates for North Atlantic tropical cyclones and 6-minute composite radar sequences over the South China Greater Bay Area for a 10-input-to-30-output-frame 3-hour task."
+    },
+    {
+      "title": "A Radar Echo Extrapolation Model Based on a Dual-Branch Encoder–Decoder and Spatiotemporal GRU",
+      "url": "https://www.mdpi.com/2073-4433/15/1/104",
+      "doi": "10.3390/atmos15010104",
+      "source": "Atmosphere / MDPI",
+      "date_added": "2026-11-30",
+      "publication_date": "2024-01-14",
+      "indexed_evidence": "Crossref refreshed the MDPI article record on 2026-11-26.",
+      "priority_dataset_match": "CIKM",
+      "radar_dataset_evidence": "The open article evaluates future radar-echo extrapolation on 6-minute CIKM AnalytiCup 2017 Shenzhen Doppler-radar maps, including a strong-echo test subset."
     }
   ]
 }
