@@ -4686,6 +4686,61 @@
       "indexed_evidence": "Crossref refreshed the MDPI article record on 2026-11-26.",
       "priority_dataset_match": "CIKM",
       "radar_dataset_evidence": "The open article evaluates future radar-echo extrapolation on 6-minute CIKM AnalytiCup 2017 Shenzhen Doppler-radar maps, including a strong-echo test subset."
+    },
+    {
+      "title": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
+      "url": "https://arxiv.org/abs/2612.05292",
+      "doi": "10.48550/arXiv.2612.05292",
+      "arxiv_id": "2612.05292",
+      "source": "arXiv",
+      "date_added": "2026-12-07",
+      "submission_date": "2026-12-03",
+      "priority_dataset_match": "SEVIR (MeteoNet is not MetNet)",
+      "radar_dataset_evidence": "The task predicts future radar-echo frames from historical radar observations, with experiments on MeteoNet weather-radar mosaics, radar-derived SEVIR VIL, and HKO-7 radar reflectivity."
+    },
+    {
+      "title": "A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting",
+      "url": "https://www.mdpi.com/2072-4292/18/23/4107",
+      "doi": "10.3390/rs18234107",
+      "source": "Remote Sensing / MDPI",
+      "date_added": "2026-12-07",
+      "publication_date": "2026-11-27",
+      "indexed_evidence": "Crossref indexed the MDPI article record on 2026-12-01.",
+      "priority_dataset_match": "SEVIR",
+      "radar_dataset_evidence": "The experiments use 1-km, 5-minute radar-derived SEVIR VIL fields at native 384 by 384 resolution, with 13 observed frames used to predict 12 future frames through 60 minutes."
+    },
+    {
+      "title": "MF-UFNO: A Fourier Neural Operators-Based Model for Radar Echo Extrapolation",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EA003740",
+      "doi": "10.1029/2024EA003740",
+      "source": "Earth and Space Science / AGU / Wiley",
+      "date_added": "2026-12-07",
+      "publication_date": "2025-07-04",
+      "indexed_evidence": "Crossref refreshed the Wiley article record on 2026-12-04.",
+      "priority_dataset_match": "None",
+      "radar_dataset_evidence": "The model uses 6-minute Nanjing S-band dual-polarization radar CAPPI sequences, fusing ZH, ZDR, and KDP from ten observed frames to predict ten future reflectivity frames."
+    },
+    {
+      "title": "Application of a Radar Echo Extrapolation-Based Deep Learning Method in Strong Convection Nowcasting",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020EA001621",
+      "doi": "10.1029/2020EA001621",
+      "source": "Earth and Space Science / AGU / Wiley",
+      "date_added": "2026-12-07",
+      "publication_date": "2021-07-20",
+      "indexed_evidence": "Crossref refreshed the Wiley article record on 2026-12-04.",
+      "priority_dataset_match": "None",
+      "radar_dataset_evidence": "The ConvGRU experiments use 6-minute HKO-7 CAPPI radar-reflectivity maps from 2009-2015 and evaluate 20-frame forecasts, including one- to two-hour strong-convection cases."
+    },
+    {
+      "title": "A Novel LSTM Model with Interaction Dual Attention for Radar Echo Extrapolation",
+      "url": "https://www.mdpi.com/2072-4292/13/2/164",
+      "doi": "10.3390/rs13020164",
+      "source": "Remote Sensing / MDPI",
+      "date_added": "2026-12-07",
+      "publication_date": "2021-01-06",
+      "indexed_evidence": "Crossref refreshed the MDPI article record on 2026-12-02.",
+      "priority_dataset_match": "CIKM",
+      "radar_dataset_evidence": "The experiments use CIKM AnalytiCup 2017 3.5-km CAPPI radar maps at 1-km and 6-minute resolution, predicting ten future frames from five historical frames."
     }
   ]
 }
